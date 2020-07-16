@@ -1,6 +1,6 @@
 :toc: macro
 :toc-title:
 :toclevels: 99
-# ModelFlow Wiki
+# ModelFlow
 
 toc::[]

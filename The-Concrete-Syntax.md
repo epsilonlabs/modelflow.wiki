@@ -1,3 +1,6 @@
+**We are working on extending this wiki page. **
+**Please, have a look at the [example projects](https://github.com/epsilonlabs/modelflow/tree/master/examples) for an idea of the types of models and tasks that are supported.**
+
 # Models
 A model that does not need configuration can be declared as:
 ```
